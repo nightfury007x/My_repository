@@ -1,0 +1,69 @@
+# ===== 构建产物 / 编译中间文件 =====
+build/
+out/
+cmake-build-*/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.a
+*.so
+*.dylib
+*.dll
+*.class
+*.pyc
+__pycache__/
+.venv/
+venv/
+
+# ===== CMake 生成文件 =====
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CMakeUserPresets.json
+
+# ===== IDE / 编辑器 =====
+.vs/
+.idea/
+.vscode/
+*.user
+*.sln.docstates
+*.layout
+
+# ===== 系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== 环境变量与密钥 =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== 音视频与大素材（避免仓库体积过大）=====
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.flv
+*.ts
+*.mp3
+*.wav
+*.pcm
+*.aac
+*.yuv
+*.h264
+*.h265
+*.hevc
+*.264
+*.265
+
+# 如需提交很小的测试素材，可用：
+#   git add -f assets/xxx.mp4
